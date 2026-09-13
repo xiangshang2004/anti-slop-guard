@@ -24,13 +24,13 @@ Academic keywords, manuscript files, datasets, figures, and code do not activate
 Clone the repository into a Codex skill directory:
 
 ```bash
-git clone https://github.com/2084413277/anti-slop-guard.git ~/.codex/skills/anti-slop-guard
+git clone https://github.com/xiangshang2004/anti-slop-guard.git ~/.codex/skills/anti-slop-guard
 ```
 
 Project-local installation can use an agent-compatible skill directory:
 
 ```bash
-git clone https://github.com/2084413277/anti-slop-guard.git .agents/skills/anti-slop-guard
+git clone https://github.com/xiangshang2004/anti-slop-guard.git .agents/skills/anti-slop-guard
 ```
 
 Installation makes the skill available. Explicit activation remains required.
