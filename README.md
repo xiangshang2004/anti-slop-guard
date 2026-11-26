@@ -21,7 +21,13 @@ Academic keywords, manuscript files, datasets, figures, and code do not activate
 
 ## Installation
 
-Clone the repository into a Codex skill directory:
+Install directly via [`skills.sh`](https://skills.sh):
+
+```bash
+npx skills add xiangshang2004/anti-slop-guard
+```
+
+Or clone the repository manually into a Codex skill directory:
 
 ```bash
 git clone https://github.com/xiangshang2004/anti-slop-guard.git ~/.codex/skills/anti-slop-guard

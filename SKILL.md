@@ -1,6 +1,9 @@
 ---
 name: anti-slop-guard
 description: User-sovereign guardrails for academic writing, experimental data, code, figures, and related operations. Use only when the user explicitly invokes `$anti-slop-guard`, says `启用该 skill`, says `该工作目录启用该 skill`, or gives an equivalent explicit activation instruction for a designated academic activity. Do not activate from academic content, manuscript files, datasets, figures, or code alone.
+license: MIT
+metadata:
+  author: xiangshang2004
 ---
 
 # Anti-Slop Guard
